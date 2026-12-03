@@ -57,6 +57,9 @@ $status = $_GET["status"] ?? "";
 <body>
 <div class="container">
     <h2>Form Pendaftaran Anggota Perpustakaan Kampus</h2>
+    <a href="data.php">
+        <button>Lihat Data Anggota</button>
+    </a>
 
     <?php if ($status === "sukses") { ?>
         <p class="sukses">Pendaftaran anggota berhasil disimpan.</p>
